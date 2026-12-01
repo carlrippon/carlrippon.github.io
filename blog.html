@@ -3,21 +3,56 @@ layout: default
 title: Writing
 permalink: /blog/
 ---
-{% assign mois = "janvier,février,mars,avril,mai,juin,juillet,août,septembre,octobre,novembre,décembre" | split: "," %}
+{% comment %}
+  One row per post pair: the English post is listed, its French twin is reached
+  through "Français" (front matter `translation:`).
+  Research explainers carry `section: research` (on both language versions),
+  plus `paper:` (the paper's title) and `paper_status:` (e.g. "Working paper").
+  Optional `paper_summary:` replaces the excerpt in the list.
+{% endcomment %}
+{% assign en_posts = site.posts | where: "lang", "en" %}
+{% assign research_posts = en_posts | where: "section", "research" %}
+{% assign essay_posts = en_posts | where_exp: "p", "p.section != 'research'" %}
 <section style="padding-top:clamp(40px,6vw,72px);">
   <div class="wrap">
-    <p class="eyebrow">Writing</p>
-    <h1 class="sec-head">Notes.</h1>
-    <p class="intro">Short pieces where I try to explain the ideas in my research in plain language. Posts come in English and French.</p>
+    <h1 class="sec-head">Writing</h1>
+    <p class="intro">Exploring economics beyond academic journals, with a particular focus on natural disasters, macroeconomics and Caribbean economies. All posts are available in English and French.</p>
 
-    <div class="post-list">
-      {% for post in site.posts %}
-      <a class="post-row" href="{{ post.url | relative_url }}">
-        <span class="date">{% if post.lang == 'fr' %}{% assign mnum = post.date | date: "%-m" | minus: 1 %}{{ post.date | date: "%-d" }} {{ mois[mnum] }} {{ post.date | date: "%Y" }}{% else %}{{ post.date | date: "%b %-d, %Y" }}{% endif %}</span>
-        <span class="ptitle">{{ post.title }}{% if post.lang %} <span class="lang-pill">{{ post.lang | upcase }}</span>{% endif %}</span>
-        {% if post.excerpt %}<span class="excerpt">{{ post.excerpt | strip_html }}</span>{% endif %}
-      </a>
-      {% endfor %}
+    {% if research_posts.size > 0 %}
+    <div class="wsec">
+      <h2 class="wsec-head">Research in Plain Language</h2>
+      <p class="wsec-desc">Accessible explanations of my own research, its findings and implications.</p>
+      <div class="post-list">
+        {% for post in research_posts %}
+        <article class="post-row">
+          <span class="date">{{ post.date | date: "%B %Y" }}</span>
+          <div class="pbody">
+            <a class="ptitle" href="{{ post.url | relative_url }}">{{ post.title }}</a>
+            {% if post.paper %}<p class="based">Based on: <em>{{ post.paper }}</em></p>{% endif %}
+            {% if post.paper_summary %}<p class="excerpt">{{ post.paper_summary }}</p>{% elsif post.excerpt %}<p class="excerpt">{{ post.excerpt | strip_html }}</p>{% endif %}
+            <p class="plinks"><a href="{{ post.url | relative_url }}">English</a>{% if post.translation %} · <a href="{{ post.translation | relative_url }}" hreflang="fr">Français</a>{% endif %}{% if post.paper_status %} <span class="lang-pill">{{ post.paper_status }}</span>{% endif %}</p>
+          </div>
+        </article>
+        {% endfor %}
+      </div>
+    </div>
+    {% endif %}
+
+    <div class="wsec">
+      <h2 class="wsec-head">Essays on Economics</h2>
+      <p class="wsec-desc">Exploring economic ideas, research and policy through the lens of natural disasters and Caribbean economies.</p>
+      <div class="post-list">
+        {% for post in essay_posts %}
+        <article class="post-row">
+          <span class="date">{{ post.date | date: "%B %Y" }}</span>
+          <div class="pbody">
+            <a class="ptitle" href="{{ post.url | relative_url }}">{{ post.title }}</a>
+            {% if post.excerpt %}<p class="excerpt">{{ post.excerpt | strip_html }}</p>{% endif %}
+            <p class="plinks"><a href="{{ post.url | relative_url }}">English</a>{% if post.translation %} · <a href="{{ post.translation | relative_url }}" hreflang="fr">Français</a>{% endif %}</p>
+          </div>
+        </article>
+        {% endfor %}
+      </div>
     </div>
   </div>
 </section>
