@@ -152,19 +152,21 @@
 
   /* research */
   .papers{display:flex;flex-direction:column;gap:0;}
-  .paper{display:grid;grid-template-columns:128px 1fr;gap:28px;padding:26px 0;border-top:1px solid var(--border);}
-  .paper:first-child{border-top:none;}
-  .paper .meta{font-family:var(--mono);font-size:.74rem;color:var(--text-muted);line-height:1.5;letter-spacing:.02em;}
-  .paper .tag{display:inline-block;margin-top:8px;padding:2px 8px;border:1px solid var(--border);border-radius:999px;
-    font-size:.66rem;letter-spacing:.08em;text-transform:uppercase;color:var(--text-2);}
-  .paper .tag.live{border-color:var(--accent);color:var(--accent);}
-  .paper h3{font-family:var(--display);font-weight:500;font-size:1.28rem;line-height:1.25;margin:0 0 .5rem;letter-spacing:-.01em;}
-  .paper p{margin:0 0 .8rem;color:var(--text-2);font-size:1.02rem;}
-  .paper .links{display:flex;gap:1.1rem;flex-wrap:wrap;}
-  .paper .links a{font-family:var(--mono);font-size:.76rem;text-decoration:none;color:var(--link);
-    border-bottom:1px solid transparent;transition:border-color .2s;}
-  .paper .links a:hover,.paper .links a:focus-visible{border-color:var(--link);}
-  .paper .links a[aria-disabled="true"]{color:var(--text-muted);pointer-events:none;}
+  .paper{padding:28px 0;border-top:1px solid var(--border);}
+  .paper:first-child{border-top:none;padding-top:8px;}
+  .paper h3{font-family:var(--display);font-weight:500;font-size:1.28rem;line-height:1.3;margin:0 0 .35rem;letter-spacing:-.01em;}
+  .paper .pmeta{font-family:var(--mono);font-size:.78rem;color:var(--text-muted);margin:0 0 .8rem;letter-spacing:.02em;}
+  .paper .psum{margin:0 0 .9rem;color:var(--text-2);font-size:1.02rem;max-width:72ch;}
+  .paper .links{display:flex;gap:1.3rem;flex-wrap:wrap;align-items:center;}
+  .paper .links a,.paper .abs-toggle{font-family:var(--mono);font-size:.8rem;text-decoration:none;color:var(--link);
+    border:none;border-bottom:1px solid transparent;background:none;padding:0;cursor:pointer;transition:border-color .2s;}
+  .paper .links a:hover,.paper .links a:focus-visible,.paper .abs-toggle:hover,.paper .abs-toggle:focus-visible{border-bottom-color:var(--link);}
+  .paper .abs-toggle .chev{display:inline-block;margin-left:.35rem;transition:transform .2s;}
+  .paper .abs-toggle[aria-expanded="true"] .chev{transform:rotate(180deg);}
+  .paper .abs-panel{margin-top:1rem;padding:18px 22px;background:var(--surface);border:1px solid var(--border);border-radius:12px;max-width:80ch;}
+  .paper .abs-panel h4{font-family:var(--display);font-weight:500;font-size:1.02rem;margin:0 0 .5rem;}
+  .paper .abs-panel p{margin:0 0 .7rem;color:var(--text);font-size:.96rem;line-height:1.6;}
+  .paper .abs-panel p:last-child{margin-bottom:0;}
 
   /* cv band */
   .cv-band{display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap;
@@ -213,7 +215,7 @@
     .nav-links.open{display:flex;}
     .nav-links a{padding:11px 0;border-top:1px solid var(--border);}
     .nav-toggle{display:inline-block;}
-    .paper,.note{grid-template-columns:1fr;gap:8px;}
+    .note{grid-template-columns:1fr;gap:8px;}
     .contact-grid{grid-template-columns:1fr;gap:28px;}
   }
 
@@ -306,40 +308,35 @@
       <p class="eyebrow">Research</p>
       <h2 class="sec-head">Papers and work in progress.</h2>
       <div class="papers">
-
+        {% for paper in site.data.papers %}
         <article class="paper">
-          <div class="meta">
-            with P. Borda<br>2026
-            <span class="tag live">Forthcoming · RERU</span>
+          <h3>{{ paper.title }}</h3>
+          {% if paper.meta and paper.meta != "" %}<p class="pmeta">{{ paper.meta }}</p>{% endif %}
+          <p class="psum">{{ paper.summary }}</p>
+          {% assign has_abs = false %}{% if paper.abstract and paper.abstract != "" %}{% assign has_abs = true %}{% endif %}
+          {% assign l = paper.links %}
+          {% assign show_links = has_abs %}
+          {% if l.pdf and l.pdf != "" %}{% assign show_links = true %}{% endif %}
+          {% if l.ssrn and l.ssrn != "" %}{% assign show_links = true %}{% endif %}
+          {% if l.doi and l.doi != "" %}{% assign show_links = true %}{% endif %}
+          {% if l.plain_language and l.plain_language != "" %}{% assign show_links = true %}{% endif %}
+          {% if show_links %}
+          <div class="links">
+            {% if has_abs %}<button class="abs-toggle" type="button" aria-expanded="false" aria-controls="abs-{{ paper.id }}">Abstract<span class="chev" aria-hidden="true">&#8964;</span></button>{% endif %}
+            {% if l.pdf and l.pdf != "" %}<a href="{{ l.pdf }}">Paper (PDF)</a>{% endif %}
+            {% if l.ssrn and l.ssrn != "" %}<a href="{{ l.ssrn }}" target="_blank" rel="noopener">SSRN</a>{% endif %}
+            {% if l.doi and l.doi != "" %}<a href="{{ l.doi }}" target="_blank" rel="noopener">DOI</a>{% endif %}
+            {% if l.plain_language and l.plain_language != "" %}<a href="{{ l.plain_language }}">Research in Plain Language</a>{% endif %}
           </div>
-          <div>
-            <h3>Inflation Tales from the French Overseas Departments</h3>
-            <p>How cyclones, global supply disruptions and local taxes pass through to consumer prices in Guadeloupe, Martinique and Réunion. Includes the first quantitative evaluation of the Bouclier Qualité Prix.</p>
+          {% endif %}
+          {% if has_abs %}
+          <div class="abs-panel" id="abs-{{ paper.id }}" hidden>
+            <h4>Abstract</h4>
+            {{ paper.abstract | markdownify }}
           </div>
+          {% endif %}
         </article>
-
-        <article class="paper">
-          <div class="meta">
-            CREDDI<br>Working paper
-            <span class="tag">DSGE</span>
-          </div>
-          <div>
-            <h3>Degraded, Not Destroyed: Hurricanes, Productivity and Country Risk in Caribbean Economies</h3>
-            <p>A two-sector model calibrated to Jamaica, Dominica and the Bahamas. In all three, output falls mainly because the capital that survives a hurricane works less efficiently, not because capital is destroyed. That productivity loss also drives most of the rise in the country risk premium.</p>
-          </div>
-        </article>
-
-        <article class="paper">
-          <div class="meta">
-            Review<br>In progress
-            <span class="tag">WIP</span>
-          </div>
-          <div>
-            <h3>Beyond the Shock: What Follows When Disaster Strikes?</h3>
-            <p>An integrative review of how disasters reshape households, sectors and states, mapping a fragmented literature into a single framework and setting out six research priorities.</p>
-          </div>
-        </article>
-
+        {% endfor %}
       </div>
     </div>
   </section>
@@ -418,6 +415,16 @@
     var len = Math.ceil(curve.getTotalLength());
     curve.style.setProperty('--len', len);
   }
+
+  // abstract toggles
+  document.querySelectorAll('.abs-toggle').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var panel = document.getElementById(btn.getAttribute('aria-controls'));
+      var open = btn.getAttribute('aria-expanded') === 'true';
+      btn.setAttribute('aria-expanded', open ? 'false' : 'true');
+      if(panel){ panel.hidden = open; }
+    });
+  });
 
   // theme toggle
   var themeBtn = document.querySelector('.theme-toggle');
