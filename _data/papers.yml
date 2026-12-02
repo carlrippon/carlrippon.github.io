@@ -1,0 +1,44 @@
+# Research section of the homepage.
+# Links: leave a field empty ("") and it does not appear on the site.
+# Fill it in when the link exists (pdf, ssrn, doi, plain_language).
+# plain_language: the URL of the "Research in Plain Language" post, e.g. /blog/titre-du-billet/
+# abstract: leave empty ("") and the Abstract toggle does not appear.
+
+- id: inflation-tales
+  title: "Inflation Tales from the French Overseas Departments"
+  meta: "Forthcoming · Revue d'Économie Régionale et Urbaine · with Patrice Borda"
+  summary: "Using monthly data from 1999 to 2021 and smooth local projections with instrumental variables, this paper examines the transmission of cyclones, global supply chain disruptions and octroi de mer shocks to disaggregated inflation in Guadeloupe, Martinique and Réunion. It also evaluates the effectiveness of the Bouclier Qualité Prix policy in mitigating tax pass-through to food prices."
+  links:
+    pdf: ""
+    ssrn: ""
+    doi: ""
+    plain_language: ""
+  abstract: |
+    This paper examines how disaggregated consumer price index categories in the French overseas departments (DROMs) of Martinique, Guadeloupe and Réunion respond to three types of exogenous shock: natural disasters, global supply chain disruptions and local fiscal frictions. It uses monthly data from 1999 to 2021. Due to their structural characteristics, high import dependence, concentrated market structures, limited substitution possibilities and recurrent exposure to extreme weather events, these territories constitute a particularly relevant empirical setting, suggesting that standard inflation transmission mechanisms may operate differently from those observed in larger, more diversified economies. Furthermore, the absence of exchange rate fluctuations within the French monetary union enables shock transmission channels to be identified in isolation from currency effects.
+
+    First, we establish that DROM prices grow at the same long-run rate as mainland French prices, responding positively to national inflation shocks and reflecting their strong import dependence. We then use the smooth local projection method, developed by Barnichon and Brownlees (2019) and combined with an instrumental variable strategy, to identify the dynamic causal effects of each shock on disaggregated inflation. Additionally, we introduce a novel proxy for local economic activity, based on night-time light satellite data, which extends coverage beyond the limitations of conventional statistical series.
+
+    Our empirical analysis yielded three significant findings. Firstly, cyclones act as a narrow supply shock, raising the prices of perishable foods, but leaving headline inflation largely unaffected. Secondly, global supply disruptions reallocate relative prices across categories rather than fuelling broad-based inflation. Thirdly, octroi de mer shocks generate no generalised inflationary pressure, producing a modest disinflationary effect in Guadeloupe and Martinique over the medium term, with little effect in Réunion. Finally, our study provides the first quantitative evaluation of the Bouclier Qualité Prix policy, demonstrating its effectiveness in mitigating the pass-through of octroi de mer shocks to food prices, particularly in Martinique and Réunion.
+
+- id: destroyed-degraded-deserted
+  title: "Destroyed, Degraded, Deserted: Hurricanes, Tourism, and Exchange-Rate Regimes in the Caribbean"
+  meta: "2026 · Single-authored"
+  summary: "This paper develops a two-sector small open economy model to examine the macroeconomic transmission of hurricanes in Jamaica, Dominica and the Bahamas. It investigates how exchange-rate regimes and economic structures shape output losses beyond physical capital destruction, particularly through productivity and tourism demand."
+  links:
+    pdf: ""
+    ssrn: ""
+    doi: ""
+    plain_language: ""
+  abstract: |
+    The value of the capital a hurricane destroys is the usual measure of the shock, but it is a poor guide to what the storm costs. We calibrate a two-sector small open economy model, with sticky nontraded prices and a productivity-sensitive country risk premium, to Jamaica, Dominica and the Bahamas, which differ in tourism exposure, external debt and exchange-rate regime, and split the first-year output loss between destruction and the channels it sets off. When these channels are switched off, 41 to 52 % of the benchmark loss remains. Which channel adds most depends on the island: the lower productivity of surviving capital in Jamaica and Dominica, the loss of visitors in the Bahamas. With sticky prices, a peg slows the decline in the relative price of nontraded goods, prolonging the output cost of weaker tourism demand: with the Bahamian structure held fixed, switching from a peg to a float lowers the share of the loss due to lost visitors from 27 to 12 %. At the benchmark calibration, the exchange-rate regime accounts for the largest part of the gaps in output losses between islands. With a premium that responds to deviations of debt from its steady state, lost productivity drives almost all of the simulated rise in the premium, and initial debt stocks explain little of these gaps.
+
+- id: beyond-the-shock
+  title: "Beyond the Shock: What Follows When Disaster Strikes?"
+  meta: "Work in progress · Literature review"
+  summary: "An integrative review of how disasters reshape households, sectors and states, mapping a fragmented literature into a single framework and setting out six research priorities."
+  links:
+    pdf: ""
+    ssrn: ""
+    doi: ""
+    plain_language: ""
+  abstract: ""
