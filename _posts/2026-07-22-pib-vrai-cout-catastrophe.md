@@ -6,57 +6,77 @@ lang: fr
 translation: /blog/why-gdp-lies-about-disaster-cost/
 categories: [recherche, economie-des-catastrophes]
 tags: [PIB, bien-être, inégalités, catastrophes, Caraïbe, résilience]
-excerpt: "Après une catastrophe, le PIB peut augmenter. Pas seulement se maintenir : augmenter. Ce paradoxe révèle que notre principal instrument de mesure passe à côté de l'essentiel, et d'abord de ceux qui souffrent le plus."
+excerpt: "Après une catastrophe, le PIB peut continuer de croître alors même que la population s'appauvrit. Ce paradoxe ne dit pas que le PIB est un mauvais indicateur, mais qu'il ne mesure pas ce que l'on cherche à connaître."
 ---
 
-*Après une catastrophe, le PIB peut augmenter. Pas seulement se maintenir : augmenter. Ce paradoxe n'est pas une bizarrerie comptable, c'est le signe que notre principal instrument de mesure passe à côté de l'essentiel, et d'abord de ceux qui souffrent le plus.*
+Après un ouragan, des familles peuvent perdre leur logement, des entreprises leurs équipements et des collectivités une partie de leurs infrastructures. Pourtant, dans les mois qui suivent, les statistiques économiques peuvent faire état d'une croissance positive, notamment sous l'effet des dépenses de reconstruction.
 
-Chaque année, les catastrophes détruisent dans le monde quelque 327 milliards de dollars d'actifs : des maisons, des routes, des usines réduites à néant en quelques heures. On s'attendrait à voir un tel désastre se lire dans les grands indicateurs économiques. Pourtant, le PIB, le chiffre que tout le monde surveille, ne baisse pas en proportion. Pire : dans les mois qui suivent une catastrophe, il a même tendance à augmenter. Comment une destruction massive peut-elle coïncider avec une croissance qui tient, voire qui accélère ?
+Comment une économie peut-elle s'appauvrir alors même que son produit intérieur brut augmente ?
 
-Ce paradoxe a des conséquences très concrètes. Tant qu'on évalue le coût d'un désastre au seul PIB, on se trompe à la fois sur son ampleur et sur les politiques qui pourraient y répondre, et l'on rend invisibles ceux qui paient le plus lourd tribut. Voici pourquoi.
+Pour comprendre ce paradoxe, il faut s'intéresser à ce que le PIB mesure réellement, mais aussi à ce qu'il ne permet pas de mesurer. Cette distinction est essentielle lorsqu'on cherche à évaluer les conséquences d'une catastrophe et à identifier les populations qui en supportent le coût le plus important.
 
-## La réponse : le PIB compte des flux, pas des stocks
+## Le PIB mesure des flux, pas des stocks
 
-Pour comprendre, il faut se rappeler ce que le PIB mesure : un flux de production sur une période, pas un stock de richesse accumulée. Or une catastrophe détruit d'abord un stock : des maisons, des écoles, des routes, des équipements. Cette destruction n'est pas soustraite du PIB, parce qu'un stock détruit n'est pas un flux. En revanche, tout ce qu'on dépense pour reconstruire, lui, est bien compté comme activité nouvelle. Résultat : la destruction passe inaperçue dans les comptes, mais la reconstruction s'y inscrit en positif.
+Il faut d'abord distinguer deux notions : la richesse dont dispose une économie à un moment donné et les biens et services qu'elle produit au cours d'une période.
 
-Ce n'est pas un détail théorique. Les économistes l'ont documenté de longue date : le PIB a tendance à augmenter dans les périodes qui suivent immédiatement une catastrophe, précisément parce que les comptes nationaux ne mesurent pas les stocks de capital détruits, alors qu'ils mesurent l'effort pour les remplacer (Skidmore et Toya, 2002). Un indicateur qui augmente peut donc parfaitement recouvrir un appauvrissement réel.
+Imaginons qu'un ouragan détruise une maison d'une valeur de 200 000 euros. Son propriétaire vient de perdre une partie importante de son patrimoine. Pourtant, cette destruction n'est pas directement soustraite du PIB, puisque celui-ci mesure la production et non la valeur du patrimoine existant. Elle est en revanche enregistrée ailleurs dans les comptes nationaux, dans les comptes de patrimoine, qui retracent l'évolution de la richesse. Mais ces comptes sont beaucoup moins suivis que le PIB.
+
+Lorsque la maison sera reconstruite, les travaux réalisés contribueront à l'activité économique. Ils mobiliseront des entreprises, des travailleurs et des matériaux. Seule la valeur ajoutée produite sur le territoire contribuera toutefois à son PIB.
+
+La reconstruction peut donc soutenir le PIB sans pour autant enrichir la société : une partie des ressources mobilisées sert simplement à remplacer ce qui existait avant la catastrophe. Cela ne signifie pas que la catastrophe stimule nécessairement l'économie : elle peut aussi interrompre des activités productives et entraîner d'importantes pertes de revenu.
 
 ## Ce que le PIB ne voit pas
 
-Le premier angle mort, c'est donc le capital détruit lui-même. La richesse qui disparaît avec les logements et les infrastructures ne figure nulle part dans une mesure de flux.
+Le PIB ne mesure donc pas directement les pertes patrimoniales : la richesse qui disparaît avec les logements et les infrastructures n'apparaît pas dans une mesure de la production.
 
-Le deuxième, ce sont les pertes intangibles : les traumatismes, la scolarité interrompue, l'érosion des liens sociaux et communautaires, la dégradation de l'environnement. Rien de tout cela ne se range dans une case des comptes nationaux, et pourtant c'est souvent ce qui pèse le plus lourd dans une vie.
+Il laisse aussi de côté les conséquences non marchandes : les traumatismes, la scolarité interrompue, l'érosion des liens sociaux et communautaires, la dégradation de l'environnement. Le PIB ne les mesure pas directement, et pourtant elles pèsent souvent très lourd dans une vie.
 
-Mais le plus grave est ailleurs. Le PIB est un agrégat : il additionne. Il traite donc de la même façon un euro perdu par une famille au bord de la subsistance et un euro perdu par un ménage aisé. Or ces deux euros ne se valent pas. C'est tout l'enjeu du basculement vers une autre mesure.
+Enfin, le PIB ne nous renseigne pas sur la manière dont les conséquences économiques d'une catastrophe se répartissent au sein de la population. Deux économies peuvent enregistrer des pertes de production comparables, alors même que les ménages qui les composent subissent des conséquences très différentes. Pour comprendre cette différence, il faut s'intéresser non plus seulement à la production, mais aussi au bien-être des individus.
 
 ## Mesurer ce qui compte vraiment : le bien-être
 
-Les économistes disposent pourtant d'un meilleur instrument de mesure. Plutôt que de s'arrêter à la production, l'économie du bien-être pose la question du coût réel pour les sociétés qui subissent le choc. Hallegatte et ses coauteurs en ont proposé l'application la plus aboutie, en traçant la chaîne complète qui relie l'aléa physique à la perte de bien-être : l'exposition, la destruction d'actifs, les pertes de revenu, les pertes de consommation, et enfin les pertes de bien-être. À chaque maillon, ce qui compte n'est pas seulement la moyenne, mais qui est touché et avec quelle capacité d'encaisser.
+Imaginons deux familles qui subissent chacune une perte de 1 000 euros après un ouragan. La première dispose d'une épargne suffisante pour y faire face. Elle pourra remplacer les biens endommagés sans modifier sensiblement ses habitudes de consommation.
 
-L'idée décisive tient en une phrase : un euro de perte ne fait pas le même mal selon qui le subit. Pour un ménage proche du seuil de survie, la même perte frappe beaucoup plus durement, parce que ses moyens d'existence reposent sur moins d'actifs, que sa consommation est déjà au plus juste, qu'il ne dispose d'aucune épargne pour amortir le choc, et qu'il lui faudra plus de temps pour se reconstruire. C'est ce que les économistes appellent l'utilité marginale décroissante de la consommation, et c'est précisément ce que l'agrégation au PIB efface.
+La seconde dispose de ressources beaucoup plus limitées. Pour faire face à cette même perte, elle devra peut-être réduire ses dépenses alimentaires, reporter des soins ou renoncer à certaines dépenses nécessaires à la scolarité de ses enfants.
 
-De là découle une mesure plus juste. Hallegatte et ses coauteurs définissent la résilience socioéconomique comme le rapport entre les pertes d'actifs et les pertes de bien-être. Quand les deux coïncident, la société répartit parfaitement le fardeau du choc ; quand cette résilience baisse, les pertes de bien-être excèdent les pertes d'actifs. Appliqué à 117 pays, le cadre donne une résilience moyenne mondiale de 62 %. Concrètement, cela signifie que pour un dollar d'actifs détruits, la perte de bien-être équivaut à environ 1,60 dollar. Mais cette moyenne masque des écarts considérables, de 25 % au Guatemala à 81 % au Danemark : à pertes d'actifs égales, une même catastrophe coûte bien plus cher, en bien-être, dans les sociétés les moins armées pour en absorber le choc. Les 327 milliards de dollars détruits chaque année que j'évoquais en ouverture ne sont donc que la partie émergée : le vrai coût, mesuré en bien-être, atteint l'équivalent de 520 milliards de dollars de consommation par an. Cet écart de près de 200 milliards, c'est exactement ce que ni le PIB ni la comptabilité des dommages ne peuvent voir.
+La perte financière est identique, mais ses conséquences sur la vie quotidienne ne le sont pas.
+
+Cette différence tient d'abord à la capacité des ménages à absorber une perte financière sans réduire leur consommation. Mais elle renvoie également à un principe fondamental de l'économie du bien-être : l'utilité marginale décroissante de la consommation. Renoncer à une même somme de consommation a généralement des conséquences plus importantes sur le bien-être d'un ménage disposant de peu de ressources que sur celui d'un ménage plus aisé.
+
+C'est précisément cette dimension que l'économie du bien-être cherche à prendre en compte lorsqu'elle évalue les conséquences d'une catastrophe. Hallegatte et ses coauteurs en ont proposé une application à l'échelle mondiale, dans un rapport de la Banque mondiale intitulé *Unbreakable* (2017). Ils retracent la chaîne qui relie l'aléa physique à la perte de bien-être : l'exposition, la destruction d'actifs, les pertes de revenu, les pertes de consommation, et enfin les pertes de bien-être. À chaque étape, il importe de savoir qui subit les pertes et dans quelle mesure il peut les absorber.
+
+Ils définissent la résilience socioéconomique comme le rapport entre les pertes d'actifs et les pertes de bien-être, exprimées dans une unité monétaire comparable. Plus une société dispose de moyens pour absorber les conséquences d'une catastrophe, plus elle peut limiter les pertes de bien-être associées à un même montant de destructions matérielles.
+
+Leurs estimations, publiées en 2017, portent sur 117 pays. Les pertes d'actifs dues aux catastrophes naturelles y atteignent en moyenne 327 milliards de dollars par an, selon les données des Nations unies que reprennent les auteurs. Les pertes de bien-être équivalent, elles, à une baisse de consommation d'environ 520 milliards de dollars par an, soit environ 60 % de plus.
+
+Ce second montant ne correspond pas à une baisse de consommation effectivement observée. Il représente l'équivalent monétaire des pertes de bien-être estimées par les auteurs. À l'échelle de l'ensemble des pays étudiés, chaque dollar d'actifs détruits correspond ainsi à environ 1,60 dollar de perte de bien-être.
+
+Ce résultat global masque toutefois des écarts considérables entre pays. La résilience socioéconomique est estimée à 25 % au Guatemala, contre 81 % au Danemark. Pour un même montant de destructions matérielles, les conséquences sur le bien-être peuvent donc être très différentes selon les capacités dont dispose une société pour absorber le choc.
+
+Une précision importante pour la Caraïbe : l'étude ne couvre pas les petits États insulaires du Pacifique et de la Caraïbe, que les auteurs comptent pourtant parmi les territoires les plus vulnérables.
 
 ## Le vrai fardeau tombe sur les plus pauvres
 
-Pourquoi cet écart ? Parce que les pertes ne se répartissent pas au hasard. Le même cadre, appliqué à l'échelle mondiale, donne un résultat qui devrait être beaucoup plus connu : les 20 % les plus pauvres ne subissent que 11 % des pertes d'actifs, mais 47 % des pertes de bien-être. En termes absolus, les pauvres perdent moins, puisqu'ils possèdent moins. En termes de bien-être, c'est-à-dire en termes de ce que la perte change réellement à leur vie, ils perdent beaucoup plus.
+Pourquoi un tel écart ? Parce que les pertes ne se répartissent pas au hasard. Selon le même rapport, les 20 % les plus pauvres de la population supportent 11 % des pertes d'actifs, mais 47 % des pertes de bien-être. La répartition des dommages matériels donne donc une image très incomplète de celle du coût humain des catastrophes.
 
-Ce déséquilibre tient à un triple désavantage : les ménages pauvres sont plus exposés, ils perdent proportionnellement davantage, et ils reçoivent moins de soutien pour se relever.
+Ce déséquilibre tient à un triple désavantage : les ménages pauvres sont plus souvent exposés, ils perdent une part plus importante de leur patrimoine lorsqu'ils sont touchés, et ils reçoivent moins de soutien pour se relever.
 
-Les prix ajoutent un canal supplémentaire, particulièrement vif dans une économie insulaire dépendante de ses importations, comme je l'évoquais dans le billet précédent. Alleyne et Lugay montrent que, dans la Caraïbe, plus l'inflation augmente, plus les prix relatifs se dispersent : certains biens flambent bien plus vite que d'autres. Là encore, ce sont ceux qui consacrent la plus grande part de leur budget à l'alimentation et à l'énergie qui encaissent le plus durement le choc, et rien de cela n'apparaît dans un chiffre de croissance.
+Dans les économies insulaires de la Caraïbe, les variations de prix peuvent accentuer ces inégalités, comme je l'évoquais dans le [billet précédent](/blog/caraibe-point-de-depart-economie-catastrophes/). Lorsqu'un ouragan perturbe les approvisionnements, certains produits alimentaires peuvent devenir plus coûteux, alors même que les revenus des ménages sont fragilisés. Cette hausse des prix n'affecte pas toutes les familles de la même manière. Pour celles qui consacrent déjà une grande partie de leurs ressources à l'alimentation, elle réduit les moyens disponibles pour satisfaire d'autres besoins essentiels. Les conséquences d'une catastrophe sur le pouvoir d'achat dépendent donc aussi de la composition du panier de consommation des ménages, une dimension qu'un indicateur agrégé comme le PIB ne permet pas de saisir directement. Le rapport de Hallegatte et ses coauteurs souligne d'ailleurs que les catastrophes peuvent provoquer d'importantes hausses des prix alimentaires, au détriment des plus pauvres, même si ce canal n'est pas intégré à leurs estimations.
 
-Conjugués, ces facteurs transforment une catastrophe en mécanisme d'aggravation des inégalités. À l'échelle humaine, l'ordre de grandeur est saisissant : les catastrophes maintiennent en permanence environ 26 millions de personnes dans l'extrême pauvreté. Voilà ce qu'un PIB en hausse peut recouvrir : une société à la fois plus pauvre et plus inégale.
+Conjugués, ces mécanismes font d'une catastrophe un facteur d'aggravation de la pauvreté et des inégalités. Selon les estimations publiées par la Banque mondiale en 2017 pour 89 pays en développement, le nombre de personnes vivant dans l'extrême pauvreté, définie dans cette étude par un seuil de 1,90 dollar par jour en parité de pouvoir d'achat, pourrait diminuer d'environ 26 millions si les catastrophes naturelles d'une année étaient évitées. Les auteurs soulignent l'incertitude de ce chiffre, compris entre 7 et 77 millions selon les hypothèses retenues. Voilà ce qu'un PIB en hausse peut recouvrir : une société à la fois plus pauvre et plus inégale.
 
 ## Changer d'instrument, changer de politique
 
-Tout cela ne relève pas d'un simple débat de méthode. Si l'on évalue une catastrophe au seul PIB, on se trompe sur le coût, mais aussi sur le remède. Mesuré en bien-être, le coût d'une catastrophe désigne d'autres leviers : non pas seulement la prévention en amont du choc, mais la capacité à l'absorber en aval, c'est-à-dire la protection sociale, l'inclusion financière, la diversification des revenus. Ce sont des politiques qui ne réduisent pas l'aléa, mais qui changent radicalement ce qu'il coûte aux plus vulnérables.
+Le choix de l'indicateur n'est pas sans conséquence sur les politiques publiques. Si l'objectif est de minimiser la valeur des actifs détruits, les investissements de prévention peuvent être orientés en priorité vers les zones où se concentrent les biens les plus coûteux.
 
-Et cela transforme une question que l'on croyait simple : si le coût est à ce point mal mesuré, que veut dire au juste « revenir à la normale » ? C'est précisément ce que j'examinerai dans le prochain billet, en montrant pourquoi la promesse d'une reprise intégrale après une catastrophe relève largement du mythe.
+Si l'objectif est de limiter les pertes de bien-être, la hiérarchie des priorités peut être différente. Protéger des logements modestes, permettre aux familles de conserver leur outil de travail ou leur garantir un revenu pendant la reconstruction peut avoir des effets considérables, même lorsque la valeur des actifs protégés est relativement faible.
+
+Cette approche ne remet pas en cause l'intérêt des politiques de prévention. Elle souligne la nécessité de les compléter par des dispositifs de protection sociale, d'accès au financement et de diversification des revenus.
+
+Le PIB reste indispensable pour mesurer l'activité économique. Mais pour comprendre ce qu'une catastrophe coûte réellement à une société, il faut aussi s'intéresser à la manière dont ses conséquences affectent la vie des individus.
+
+Et cela transforme une question que l'on croyait simple : si le coût d'une catastrophe est à ce point mal mesuré, que veut dire au juste « revenir à la normale » ? C'est ce que j'examine dans le [billet suivant](/blog/mythe-reprise-integrale/), en montrant pourquoi la promesse d'une reprise intégrale après une catastrophe relève largement du mythe.
 
 ## Références
 
-Alleyne, D., & Lugay, B. (2011). *Inflation and the Variability of Relative Prices in the Caribbean: Evidence from Panel Threshold Models*. ECLAC, Project Documents, LC/W.444.
-
 Hallegatte, S., Vogt-Schilb, A., Bangalore, M., & Rozenberg, J. (2017). *Unbreakable: Building the Resilience of the Poor in the Face of Natural Disasters*. Climate Change and Development. Washington, DC : World Bank.
-
-Skidmore, M., & Toya, H. (2002). Do Natural Disasters Promote Long-Run Growth? *Economic Inquiry*, 40(4), 664-687.
