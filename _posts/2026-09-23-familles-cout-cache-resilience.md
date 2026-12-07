@@ -6,84 +6,154 @@ lang: fr
 translation: /blog/what-families-lose-holding-on/
 categories: [recherche, economie-des-catastrophes]
 tags: [ménages, résilience, pauvreté, solidarité, diaspora, Caraïbe]
-excerpt: "On célèbre la résilience des familles après un ouragan. Mais derrière ce mot se cache une série de sacrifices de plus en plus coûteux."
+excerpt: "Après une catastrophe, les décisions qui permettent aux familles de faire face à l'urgence peuvent aussi compromettre leur avenir. Comprendre le coût de ces sacrifices permet de mieux saisir ce que signifie réellement la résilience."
 ---
 
-*On célèbre volontiers la résilience des familles après un ouragan. Mais derrière ce mot se cache une suite de sacrifices, chacun plus coûteux que le précédent.*
+*On célèbre volontiers la résilience des familles après un ouragan. Mais derrière cette capacité à tenir le coup se cachent parfois des sacrifices dont les conséquences durent bien au-delà de la catastrophe.*
 
-Les billets précédents portaient sur l'économie dans son ensemble : les trajectoires de croissance, la mesure du coût, les scénarios de reprise. Celui-ci change d'échelle et s'intéresse aux ménages. Dans les semaines qui suivent un ouragan, une famille touchée doit faire des choix : puiser dans l'épargne, emprunter, solliciter un proche, vendre un outil de travail, parfois retirer un enfant de l'école. Ces choix ont un coût, souvent invisible, et ils expliquent en partie pourquoi les pertes d'une catastrophe durent bien au-delà de l'événement.
+Les billets précédents portaient sur l'économie dans son ensemble : la mesure du coût des catastrophes, les trajectoires de croissance et les [scénarios de reprise](/blog/mythe-reprise-integrale/). Celui-ci change d'échelle et s'intéresse aux ménages.
+
+Dans les semaines qui suivent un ouragan, une famille touchée doit faire des choix : puiser dans son épargne, emprunter, solliciter un proche, vendre un outil de travail, parfois réduire ses dépenses alimentaires ou interrompre la scolarité d'un enfant.
+
+Ces décisions permettent de faire face à l'urgence, mais elles peuvent aussi compromettre la capacité de la famille à se relever. C'est cette dimension souvent invisible du coût des catastrophes que je voudrais explorer ici.
 
 ## La solidarité, et le mur qu'elle rencontre
 
-Commençons par ce qui fonctionne. L'entraide entre proches et entre voisins est une réalité, pas une image d'Épinal, et les économistes l'ont documentée avec précision.
+Commençons par ce qui fonctionne. L'entraide entre proches et entre voisins constitue une forme de protection contre les difficultés économiques.
 
-L'étude de référence reste celle de Robert Townsend (1994), conduite dans des villages indiens. Elle montre que la consommation des ménages y varie assez peu en fonction de leurs difficultés propres. Quand un ménage perd sa récolte alors que ses voisins sont épargnés, l'entraide compense une grande partie de la perte : l'assurance informelle remplit son office.
+Dans une étude de référence consacrée à plusieurs villages indiens, Robert Townsend (1994) montre que la consommation des ménages est relativement peu sensible aux variations de leurs revenus propres. Lorsqu'une famille traverse une difficulté que les autres ne connaissent pas, les ressources disponibles au sein de la communauté peuvent contribuer à amortir le choc.
 
-Townsend établit aussi la limite de ce mécanisme, et c'est elle qui nous intéresse ici. Cette protection tient parce que les malheurs sont décalés dans le temps et répartis entre les ménages : celui qui aide aujourd'hui sera aidé demain. Elle disparaît lorsque tout le monde est touché simultanément. Un cyclone relève exactement de ce second cas, puisqu'il n'atteint pas une famille mais un territoire entier, et que ceux qui pourraient aider sont eux-mêmes sinistrés. Ce n'est pas une question de générosité mais de mutualisation : un risque qui frappe tout le monde au même moment ne peut pas être partagé à l'intérieur du groupe.
+Les économistes parlent d'assurance informelle.
 
-## L'exception de la diaspora
+Mais cette forme de protection rencontre une limite lorsque les difficultés individuelles deviennent collectives. Si une famille perd sa récolte alors que ses voisins sont épargnés, ceux-ci peuvent lui venir en aide. Si une grande partie du village perd sa récolte au même moment, les ressources disponibles pour organiser cette solidarité diminuent précisément lorsque les besoins augmentent.
 
-Il existe pourtant une échappatoire : l'argent qui vient de l'extérieur.
+Un ouragan peut placer une communauté dans cette seconde situation. L'entraide demeure, mais sa capacité à absorber les pertes peut être considérablement réduite.
 
-Aux Philippines, Dean Yang et Hwa Jin Choi (2007) ont montré que les proches installés à l'étranger envoient davantage d'argent lorsque la famille restée au pays traverse une difficulté. Quand le revenu d'un ménage baisse, les transferts augmentent et compensent environ 60 % de la perte. Contrairement à l'entraide locale, cette assurance résiste aux chocs collectifs, précisément parce que celui qui envoie l'argent vit ailleurs et n'a pas été touché.
+Ce n'est pas une question de générosité, mais de mutualisation du risque.
 
-Deux nuances s'imposent toutefois. D'abord, cette protection ne joue que pour les ménages qui ont effectivement un proche à l'étranger, ce qui crée une inégalité de plus entre les familles selon qu'un des leurs est parti ou non. Ensuite, même à 60 %, la compensation reste partielle. Le trou n'est pas comblé, il est réduit.
+## La diaspora comme forme d'assurance
 
-## La hiérarchie des sacrifices
+Lorsque les ressources disponibles au sein d'une communauté ne suffisent plus, une partie de la protection peut venir de l'extérieur.
 
-Que se passe-t-il quand ni l'entraide ni les proches à l'étranger ne suffisent ? Les ménages suivent alors un ordre assez régulier, observé dans de nombreux pays.
+Aux Philippines, Dean Yang et HwaJung Choi (2007) ont étudié la réaction des transferts d'argent envoyés par les migrants à la suite de variations de revenu liées aux chocs pluviométriques. Pour les ménages dont un membre vit à l'étranger, leurs estimations suggèrent que ces transferts compensent environ 60 % des pertes de revenu étudiées.
 
-On puise d'abord dans l'épargne, quand il y en a. On emprunte ensuite, formellement ou non. Et lorsque ces recours sont épuisés, on vend. D'abord des biens de confort, puis, en dernier ressort, des actifs productifs : le véhicule qui servait à travailler, l'outillage, le stock, la barque, les bêtes. Ces ventes se font dans l'urgence, donc à mauvais prix, souvent au moment précis où tout le monde vend la même chose.
+L'intérêt de ce mécanisme tient à la diversification géographique du risque. Un proche installé à l'étranger peut continuer à disposer de revenus alors même que la famille restée au pays subit une catastrophe.
 
-C'est ce dernier palier qui change la nature du problème. Tant qu'on vend des biens de confort, on réduit son niveau de vie sans compromettre ses revenus futurs. Quand on vend son outil de travail, on ampute sa capacité future à gagner sa vie. La catastrophe cesse alors d'être une mauvaise passe : elle modifie durablement la trajectoire du ménage.
+Cette intuition est particulièrement pertinente pour les économies caribéennes, où les liens familiaux s'étendent souvent au-delà du territoire d'origine.
 
-Cet ordre n'a pourtant rien d'universel. En Éthiopie, Michael Carter et ses coauteurs (2007) observent que les ménages les plus pauvres font souvent l'inverse : ils s'accrochent à leurs quelques actifs et rognent d'abord sur la nourriture. La logique est implacable. Quand il ne reste qu'un seul animal de trait, le vendre revient à renoncer définitivement à toute possibilité de remonter la pente. Mieux vaut avoir faim aujourd'hui que n'avoir plus rien demain.
+Mais cette protection n'est ni universelle ni complète. Toutes les familles ne disposent pas de proches à l'étranger capables de leur apporter un soutien financier, et les ressources envoyées ne suffisent pas nécessairement à compenser l'ensemble des pertes.
 
-Tous les ménages n'arrivent pas non plus au dernier palier au même rythme. Après les inondations de Mumbai en 2005, Archana Patankar et Anand Patwardhan (2016) ont mesuré les pertes des ménages, et le dégradé est saisissant : pour les plus pauvres, elles ont représenté l'équivalent de plus de six mois de revenu, contre quatre à cinq mois pour les bas revenus, environ trois mois pour les classes moyennes et deux mois pour les catégories les plus aisées. Dans la même ville et pour la même inondation, les ménages les plus pauvres ont donc perdu, rapporté à leur revenu, trois fois plus que les plus aisés. Pour eux, le moment où il faut vendre l'outil de travail arrive bien plus tôt.
+Le manque à gagner est réduit, pas nécessairement comblé.
 
-Et ces moyennes masquent encore l'essentiel. Au Bangladesh comme au Pakistan, les pertes médianes sont environ deux fois inférieures aux pertes moyennes : une minorité de ménages concentre la majeure partie des dommages. Derrière un chiffre agrégé d'apparence supportable se cachent donc quelques familles pour qui tout s'est effondré.
+## Les arbitrages derrière les sacrifices
 
-## Le seuil au-delà duquel on ne revient plus
+Que se passe-t-il lorsque ni l'entraide ni les transferts reçus de l'extérieur ne suffisent ?
 
-Ce point de non-retour, les économistes lui ont donné un cadre. Michael Carter et Christopher Barrett (2006) ont proposé de penser la pauvreté à partir des actifs plutôt que des revenus, et cette approche permet une distinction essentielle : celle entre la pauvreté transitoire, dont on sort avec le temps, et la pauvreté structurelle, dont on ne sort pas.
+Les ménages disposent de plusieurs moyens pour faire face à leurs besoins immédiats. Ils peuvent puiser dans leur épargne, emprunter ou vendre une partie de leurs biens. Mais toutes ces décisions n'ont pas les mêmes conséquences sur leur avenir.
 
-L'idée est qu'il existe un seuil de patrimoine en dessous duquel la reconstitution devient presque impossible. Au-dessus, un ménage appauvri se rétablit progressivement. En dessous, il n'a plus assez d'actifs pour générer le surplus qui lui permettrait de remonter, et il s'installe durablement dans la pauvreté. Chaque vente d'urgence rapproche de ce seuil. Chaque catastrophe supplémentaire pousse un peu plus de familles de l'autre côté.
+Imaginons un pêcheur dont les revenus diminuent après un ouragan. Il peut utiliser son épargne pour continuer à nourrir sa famille pendant quelques semaines. Si celle-ci est insuffisante, il peut être amené à vendre certains de ses biens. Mais vendre sa barque ou son matériel de pêche revient aussi à compromettre sa capacité future à gagner sa vie.
 
-Ce seuil a été mesuré concrètement, après un ouragan. Carter et ses coauteurs (2007) ont suivi des ménages ruraux honduriens frappés par Mitch en 1998. Premier constat, contre-intuitif : 44 % des ménages ont perdu des actifs productifs, et cette proportion augmente avec la richesse, de 22 % dans le quart le plus pauvre à 68 % dans le quart le plus aisé. Les plus riches ont donc été les plus souvent touchés, simplement parce qu'ils avaient davantage à perdre.
+Deux stratégies peuvent alors entrer en tension : préserver sa consommation présente en mobilisant son patrimoine, ou protéger son patrimoine au prix d'une réduction de sa consommation.
 
-Mais la suite renverse ce constat. Les ménages aisés ont récupéré en quelques années, tandis que chez les plus pauvres les effets ont duré bien plus longtemps et frappé bien plus durement. Plus douloureux encore : avant Mitch, les ménages pauvres accumulaient des actifs plus vite que les riches, et l'ouragan a interrompu ce rattrapage. Les auteurs estiment un seuil autour de 250 dollars d'actifs, en dessous duquel les ménages s'enferment durablement dans la pauvreté. Ils mènent le même exercice en Éthiopie, auprès de ménages frappés par la sécheresse, et y situent ce seuil à l'équivalent d'à peine plus d'un demi-bœuf. Les auteurs soulignent eux-mêmes que ces estimations reposent sur des hypothèses fortes, mais le sens du résultat ne fait guère de doute.
+Dans leur étude de ménages ruraux éthiopiens confrontés à la sécheresse, Michael Carter et ses coauteurs (2007) montrent que certains ménages pauvres cherchent précisément à protéger leurs quelques actifs productifs, quitte à réduire leur consommation alimentaire.
 
-Les données de long terme confirment cette inertie. En Éthiopie, Stefan Dercon (2004) mesure l'ampleur de l'effondrement patrimonial provoqué par la famine du milieu des années 1980 : entre les ventes forcées et les animaux morts, la proportion de ménages détenant encore un cheptel significatif est tombée d'environ 75 % avant la crise à la moitié en 1989. Et l'empreinte de ce choc se lit très longtemps après. Les chocs pluviométriques pèsent sur la croissance de la consommation une décennie plus tard, et la sévérité de la famine explique encore les trajectoires des années 1990. Le passé ne passe pas.
+Pour une famille qui ne possède plus qu'un animal de trait, le vendre peut signifier perdre l'un de ses principaux moyens de subsistance. Mais renoncer à une partie de son alimentation peut également avoir des conséquences durables, notamment sur la santé des enfants.
 
-## Le coût qui frappe avant la catastrophe
+Dans les deux cas, les décisions prises pour faire face à l'urgence peuvent rendre la reprise plus difficile.
 
-J'en viens au résultat le plus surprenant de ce billet, et à mes yeux le plus important.
+## Quand une catastrophe peut enfermer dans la pauvreté
 
-Jusqu'ici, nous avons parlé de ce que coûte une catastrophe une fois survenue. Mais le simple fait de vivre sous la menace d'une catastrophe a déjà un coût, et il est énorme. Chris Elbers, Jan Willem Gunning et Bill Kinsey (2007) ont étudié des agriculteurs du Zimbabwe exposés au risque climatique. Leur estimation : le stock de capital de ces ménages est inférieur de 46 % à ce qu'il serait en l'absence de risque.
+Les conséquences de ces décisions peuvent aller bien au-delà d'une baisse temporaire du niveau de vie.
 
-Le plus frappant est ailleurs. Environ deux tiers de cet écart ne viennent pas des destructions effectivement subies. Ils viennent du comportement adopté face au risque : on n'investit pas dans l'équipement qui augmenterait le rendement, on préfère des activités moins productives mais plus sûres, on garde son argent disponible plutôt que de l'immobiliser. Autrement dit, la majeure partie du coût du risque est payée pour des catastrophes qui n'ont jamais eu lieu.
+Michael Carter et Christopher Barrett (2006) proposent d'étudier la persistance de la pauvreté à partir des actifs dont disposent les ménages, plutôt que de leurs seuls revenus. Ces actifs, qu'il s'agisse d'équipements, de terres ou de bétail, contribuent à déterminer les revenus qu'un ménage pourra générer demain.
 
-C'est un renversement de perspective complet. Nous avons l'habitude de compter les dégâts après l'événement. Or l'essentiel de la facture est prélevé en continu, sous forme d'investissements jamais réalisés, d'entreprises jamais créées, de projets jamais tentés. Si ce résultat se transpose, une île exposée serait plus pauvre non seulement parce qu'elle est frappée, mais parce qu'elle vit dans l'anticipation d'être frappée.
+Dans certaines conditions, cette dynamique peut faire apparaître un seuil critique. Au-dessus de ce seuil, un ménage appauvri par une catastrophe peut disposer de suffisamment de ressources pour reconstituer progressivement son patrimoine. En dessous de ce seuil, ses revenus peuvent devenir insuffisants pour couvrir ses besoins immédiats tout en finançant les investissements nécessaires à son rétablissement.
 
-## Ce qui marche vraiment
+La faiblesse de son patrimoine limite ses revenus, et la faiblesse de ses revenus l'empêche de reconstituer son patrimoine.
 
-Faut-il en conclure à l'impuissance ? Non, et deux résultats récents montrent où agir.
+C'est ce que les économistes appellent une trappe à pauvreté.
 
-Le premier concerne l'assurance, et il est plus subtil qu'il n'y paraît. Au Kenya, Sarah Janzen et Michael Carter (2019) ont évalué une assurance indexée sur les pertes de bétail. Elle fonctionne, mais pas de la même façon selon les ménages. Chez les plus aisés, dont le risque principal est de perdre leur capital, elle réduit massivement la probabilité de vendre des actifs, de 96 points de pourcentage. Chez les plus pauvres, dont la consommation couvre à peine l'essentiel, elle réduit de 49 points la probabilité de sauter des repas. Le même produit protège le patrimoine des uns et l'alimentation des autres. Juger un tel dispositif sur un seul critère, les ventes d'actifs ou les repas sautés, reviendrait donc à ne voir que la moitié de ce qu'il apporte.
+<figure>
+  <img src="/assets/images/billet04_graphique1_fr.svg" alt="Dynamique théorique des actifs : une courbe d'accumulation coupe la diagonale en trois points, un équilibre bas, un seuil critique instable et un équilibre haut ; en dessous du seuil, les actifs convergent vers l'équilibre bas, au-dessus vers l'équilibre haut">
+  <figcaption>Une trappe à pauvreté : en dessous du seuil critique, les actifs d'un ménage tendent vers un équilibre bas ; au-dessus, vers un équilibre haut. Les flèches indiquent le sens d'évolution du patrimoine des ménages selon leur niveau initial d'actifs. Illustration théorique, d'après le cadre de Carter et Barrett (2006).</figcaption>
+</figure>
 
-Le second concerne les transferts monétaires. Patrick Premand et Quentin Stoeffler (2022) ont évalué au Sahel des programmes pluriannuels versés indépendamment de tout événement. Ces transferts augmentent la consommation d'environ 10 %, mais surtout, pour les ménages ensuite frappés par une sécheresse, le gain de bien-être dépasse le montant même du transfert. La raison tient à l'épargne et au lissage des revenus qu'ils rendent possibles. Un filet de sécurité déjà en place au moment du choc vaut bien plus que la même somme versée dans l'urgence, une fois la catastrophe survenue.
+Une catastrophe peut alors faire basculer certains ménages vers une situation de pauvreté persistante. La vente d'actifs productifs, lorsqu'elle devient nécessaire pour faire face à l'urgence, peut renforcer ce mécanisme.
+
+Carter et ses coauteurs (2007) étudient cette possibilité en suivant des ménages ruraux honduriens touchés par l'ouragan Mitch en 1998. Leurs résultats suggèrent que les ménages disposant de davantage de ressources ont généralement mieux surmonté les conséquences du choc, tandis que les perspectives d'accumulation des ménages les plus pauvres se sont détériorées.
+
+Ces trajectoires ne dépendent donc pas seulement de l'ampleur des dommages, mais aussi des ressources dont les ménages disposaient avant la catastrophe.
+
+Cette persistance apparaît également dans les travaux de Stefan Dercon (2004) sur l'Éthiopie rurale. Les effets des chocs pluviométriques et de la famine du milieu des années 1980 restent perceptibles dans les trajectoires de consommation des ménages au cours de la décennie suivante. Les conséquences d'une crise ne disparaissent donc pas nécessairement lorsque l'urgence prend fin.
+
+## Le coût du risque avant même la catastrophe
+
+Jusqu'ici, nous avons parlé de ce que coûte une catastrophe une fois survenue. Mais le simple fait de vivre sous la menace d'un choc peut déjà avoir des conséquences économiques importantes.
+
+Imaginons un agriculteur qui hésite à investir dans un équipement susceptible d'augmenter sa production. Si cet investissement mobilise l'essentiel de son épargne et risque d'être compromis par une sécheresse, il peut préférer y renoncer. Il protège ainsi une partie de ses ressources, mais se prive également des revenus supplémentaires que cet investissement aurait pu lui procurer.
+
+Cette intuition a été étudiée par Chris Elbers, Jan Willem Gunning et Bill Kinsey (2007) à partir de données sur des ménages ruraux au Zimbabwe.
+
+Selon leurs estimations, le stock moyen de capital attendu à long terme est inférieur de 46 % à celui qui prévaudrait dans un scénario sans risque.
+
+Le résultat le plus frappant concerne l'origine de cet écart. Environ deux tiers de celui-ci s'expliquent par les comportements adoptés en réponse au risque, plutôt que par les conséquences directes des chocs réalisés.
+
+<figure>
+  <img src="/assets/images/billet04_graphique2_fr.svg" alt="L'exposition au risque produit un effet avant le choc, lié aux comportements de précaution, et un effet après le choc, lié aux pertes réalisées ; dans l'étude d'Elbers et ses coauteurs, environ deux tiers de l'écart de capital estimé relèvent du premier, un tiers du second">
+  <figcaption>Décomposition de l'écart de capital estimé par Elbers, Gunning et Kinsey (2007) pour des ménages ruraux du Zimbabwe. Décomposition approximative, propre au modèle et à l'échantillon étudiés.</figcaption>
+</figure>
+
+Le coût économique du risque ne se limite donc pas aux pertes enregistrées lorsqu'une catastrophe survient. Il comprend également les possibilités de développement auxquelles les ménages renoncent pour se protéger contre l'incertitude.
+
+Ce résultat, propre au contexte étudié par les auteurs, soulève une question particulièrement pertinente pour la Caraïbe : dans quelle mesure l'exposition répétée aux catastrophes affecte-t-elle les décisions d'investissement des ménages et des entreprises, même en dehors des périodes de crise ?
+
+## Ce que les dispositifs de protection peuvent changer
+
+Un premier enseignement concerne l'assurance.
+
+Au Kenya, Sarah Janzen et Michael Carter (2019) étudient les effets d'une assurance indicielle destinée à protéger les éleveurs contre les pertes de bétail associées à la sécheresse.
+
+À partir des stratégies d'adaptation déclarées par les ménages lors de la sécheresse de 2011, leurs résultats montrent que les bénéfices de l'assurance diffèrent selon les ressources dont disposent les ménages.
+
+Pour les ménages relativement plus aisés de leur échantillon, les auteurs estiment que l'assurance réduit de 96 points de pourcentage la probabilité de recourir à la vente d'actifs après un choc.
+
+Pour les ménages les plus pauvres, elle réduit de 49 points de pourcentage la probabilité de réduire le nombre de repas pour faire face à la sécheresse.
+
+Le même dispositif peut donc protéger le patrimoine productif des uns et la consommation essentielle des autres.
+
+Évaluer son efficacité uniquement à partir des ventes d'actifs, ou uniquement à partir de la consommation alimentaire, reviendrait à négliger une partie de ses bénéfices.
+
+Un deuxième enseignement concerne les transferts monétaires.
+
+Patrick Premand et Quentin Stoeffler (2022) étudient un programme régulier de transferts monétaires destiné aux ménages pauvres du Niger rural.
+
+Leurs résultats montrent que le programme augmente la consommation des ménages d'environ 10 % en moyenne. Mais ses bénéfices sont particulièrement importants pour les familles confrontées à la sécheresse, chez lesquelles les gains de bien-être estimés dépassent le montant des transferts reçus.
+
+Les transferts permettent notamment aux ménages de mieux préserver leurs revenus agricoles et ceux issus d'autres activités économiques lorsque le choc survient.
+
+Leur intérêt ne tient donc pas uniquement aux ressources financières supplémentaires qu'ils apportent. Ils peuvent également renforcer la capacité des ménages à faire face à une crise sans compromettre leurs moyens d'existence.
+
+Un dispositif de protection sociale déjà en place peut ainsi jouer un rôle important dans la résilience des familles face aux catastrophes.
+
+Ces deux études illustrent une même idée : les dispositifs de protection ne servent pas uniquement à compenser les pertes. Ils peuvent également modifier les décisions que les ménages sont contraints de prendre après un choc.
 
 ## La résilience n'est pas une vertu, c'est une infrastructure
 
-Nous employons souvent le mot résilience comme un compliment, pour saluer le courage de ceux qui encaissent. Ce billet dit l'inverse : ce que nous prenons pour du courage est le plus souvent une suite de sacrifices, et l'admiration que nous exprimons dispense parfois de regarder ce qu'ils coûtent.
+Nous employons souvent le mot résilience pour saluer le courage des familles qui font face aux catastrophes. Ce courage est bien réel. Mais il ne suffit pas à expliquer pourquoi certaines familles se relèvent alors que d'autres continuent de supporter les conséquences du choc pendant des années.
 
-La véritable résilience ne se mesure pas au courage des familles, mais à ce dont elles disposent au moment du choc : une épargne, une assurance qui indemnise rapidement, un filet social déjà en place, un accès au crédit qui ne se referme pas. Encore faut-il que ces dispositifs atteignent ceux qui en ont le plus besoin, ce qui est loin d'être acquis. Hallegatte et ses coauteurs (2017) relèvent qu'au Népal, après les inondations et glissements de terrain de 2011, à peine 6 % des ménages très pauvres avaient sollicité un soutien public, contre près de 90 % des ménages aisés.
+La capacité à se relever dépend aussi des ressources disponibles au moment de la catastrophe : une épargne mobilisable, une assurance adaptée, un dispositif de protection sociale déjà en place, un accès au financement qui ne disparaît pas lorsque les revenus diminuent.
 
-C'est aussi ce qui relie ce billet aux précédents. Si les pertes de bien-être excèdent les pertes d'actifs, si les trajectoires divergent au lieu de converger, c'est en grande partie parce qu'au niveau des ménages, chaque ajustement d'urgence ampute un peu leur capacité à se relever. Comprendre finement ces mécanismes, et la manière dont les dispositifs de protection existants les atténuent ou non, reste largement à faire. C'est, à mes yeux, l'un des chantiers les plus utiles de la recherche sur les catastrophes.
+Encore faut-il que ces dispositifs soient accessibles aux familles qui en ont le plus besoin.
+
+C'est ce qui relie ce billet aux précédents. Lorsque les ménages doivent réduire leur alimentation, interrompre la scolarité de leurs enfants ou vendre leurs moyens de production, les conséquences d'une catastrophe peuvent dépasser largement la valeur des biens détruits. Les décisions prises pour faire face à l'urgence peuvent également contribuer à la persistance des pertes économiques.
+
+Comprendre ces mécanismes permet de poser autrement la question de la résilience. Il ne s'agit pas seulement de savoir comment les familles parviennent à tenir le coup, mais aussi de comprendre à quel prix elles y parviennent et comment ce prix pourrait être réduit.
+
+La résilience ne devrait pas se construire au détriment de l'avenir des familles.
+
+Reste une question : qui finance ces protections, et à quel moment ? C'est l'objet du [billet suivant](/blog/apres-ouragan-qui-paie-quand/).
 
 ## Références
-
-Brouwer, R., Akter, S., Brander, L., & Haque, E. (2007). Socioeconomic Vulnerability and Adaptation to Environmental Risk: A Case Study of Climate Change and Flooding in Bangladesh. *Risk Analysis*, 27(2), 313-326.
 
 Carter, M. R., & Barrett, C. B. (2006). The Economics of Poverty Traps and Persistent Poverty: An Asset-Based Approach. *Journal of Development Studies*, 42(2), 178-199.
 
@@ -93,16 +163,10 @@ Dercon, S. (2004). Growth and shocks: evidence from rural Ethiopia. *Journal of 
 
 Elbers, C., Gunning, J. W., & Kinsey, B. (2007). Growth and Risk: Methodology and Micro Evidence. *World Bank Economic Review*, 21(1), 1-20.
 
-Hallegatte, S., Vogt-Schilb, A., Bangalore, M., & Rozenberg, J. (2017). *Unbreakable: Building the Resilience of the Poor in the Face of Natural Disasters*. Washington, DC : World Bank.
-
 Janzen, S. A., & Carter, M. R. (2019). After the Drought: The Impact of Microinsurance on Consumption Smoothing and Asset Protection. *American Journal of Agricultural Economics*, 101(3), 651-671.
-
-Kurosaki, T. (2012). *Household-level Recovery after Floods in a Developing Country: Further Evidence from Khyber Pakhtunkhwa, Pakistan*. PRIMCED Discussion Paper Series, No. 27.
-
-Patankar, A., & Patwardhan, A. (2016). Estimating the uninsured losses due to extreme weather events and implications for informal sector vulnerability: a case study of Mumbai, India. *Natural Hazards*, 80(1), 285-310.
 
 Premand, P., & Stoeffler, Q. (2022). Cash transfers, climatic shocks and resilience in the Sahel. *Journal of Environmental Economics and Management*, 116, 102744.
 
 Townsend, R. M. (1994). Risk and Insurance in Village India. *Econometrica*, 62(3), 539-591.
 
-Yang, D., & Choi, H. J. (2007). Are Remittances Insurance? Evidence from Rainfall Shocks in the Philippines. *World Bank Economic Review*, 21(2), 219-248.
+Yang, D., & Choi, H. (2007). Are Remittances Insurance? Evidence from Rainfall Shocks in the Philippines. *World Bank Economic Review*, 21(2), 219-248.
