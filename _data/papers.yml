@@ -1,14 +1,16 @@
 # Research section of the homepage.
 # Links: leave a field empty ("") and it does not appear on the site.
-# Fill it in when the link exists (pdf, ssrn, doi, plain_language).
+# Fill it in when the link exists (journal, pdf, ssrn, doi, plain_language).
+# journal: the article's page on the publisher's site.
 # plain_language: the URL of the "Research in Plain Language" post, e.g. /blog/titre-du-billet/
 # abstract: leave empty ("") and the Abstract toggle does not appear.
 
 - id: inflation-tales
   title: "Inflation Tales from the French Overseas Departments"
-  meta: "Forthcoming · Revue d'Économie Régionale et Urbaine · with Patrice Borda"
+  meta: "2026 · Revue d'Économie Régionale et Urbaine, no. 5, pp. 777–811 · with Patrice Borda"
   summary: "Using monthly data from 1999 to 2021 and smooth local projections with instrumental variables, this paper examines the transmission of cyclones, global supply chain disruptions and octroi de mer shocks to disaggregated inflation in Guadeloupe, Martinique and Réunion. It also evaluates the effectiveness of the Bouclier Qualité Prix policy in mitigating tax pass-through to food prices."
   links:
+    journal: "https://www.revues.armand-colin.com/eco-sc-politique/revue-deconomie-regionale-urbaine/revue-deconomie-regionale-urbaine-52026/enseignements-linflation-departements-francais-doutre-mer"
     pdf: ""
     ssrn: ""
     doi: ""
@@ -25,6 +27,7 @@
   meta: "2026 · Single-authored"
   summary: "This paper develops a two-sector small open economy model to examine the macroeconomic transmission of hurricanes in Jamaica, Dominica and the Bahamas. It investigates how exchange-rate regimes and economic structures shape output losses beyond physical capital destruction, particularly through productivity and tourism demand."
   links:
+    journal: ""
     pdf: ""
     ssrn: ""
     doi: ""
@@ -37,6 +40,7 @@
   meta: "Work in progress · Literature review"
   summary: "An integrative review of how disasters reshape households, sectors and states, mapping a fragmented literature into a single framework and setting out six research priorities."
   links:
+    journal: ""
     pdf: ""
     ssrn: ""
     doi: ""
