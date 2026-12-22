@@ -316,6 +316,7 @@
           {% assign has_abs = false %}{% if paper.abstract and paper.abstract != "" %}{% assign has_abs = true %}{% endif %}
           {% assign l = paper.links %}
           {% assign show_links = has_abs %}
+          {% if l.journal and l.journal != "" %}{% assign show_links = true %}{% endif %}
           {% if l.pdf and l.pdf != "" %}{% assign show_links = true %}{% endif %}
           {% if l.ssrn and l.ssrn != "" %}{% assign show_links = true %}{% endif %}
           {% if l.doi and l.doi != "" %}{% assign show_links = true %}{% endif %}
@@ -323,6 +324,7 @@
           {% if show_links %}
           <div class="links">
             {% if has_abs %}<button class="abs-toggle" type="button" aria-expanded="false" aria-controls="abs-{{ paper.id }}">Abstract<span class="chev" aria-hidden="true">&#8964;</span></button>{% endif %}
+            {% if l.journal and l.journal != "" %}<a href="{{ l.journal }}" target="_blank" rel="noopener">Journal</a>{% endif %}
             {% if l.pdf and l.pdf != "" %}<a href="{{ l.pdf }}">Paper (PDF)</a>{% endif %}
             {% if l.ssrn and l.ssrn != "" %}<a href="{{ l.ssrn }}" target="_blank" rel="noopener">SSRN</a>{% endif %}
             {% if l.doi and l.doi != "" %}<a href="{{ l.doi }}" target="_blank" rel="noopener">DOI</a>{% endif %}
