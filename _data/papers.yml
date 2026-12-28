@@ -7,14 +7,19 @@
 
 - id: inflation-tales
   title: "Inflation Tales from the French Overseas Departments"
-  meta: "2026 · Revue d'Économie Régionale et Urbaine, no. 5, pp. 777–811 · with Patrice Borda"
+  meta: "2026 · Revue d'Économie Régionale & Urbaine, no. 5, pp. 777–812 · with Patrice Borda"
   summary: "Using monthly data from 1999 to 2021 and smooth local projections with instrumental variables, this paper examines the transmission of cyclones, global supply chain disruptions and octroi de mer shocks to disaggregated inflation in Guadeloupe, Martinique and Réunion. It also evaluates the effectiveness of the Bouclier Qualité Prix policy in mitigating tax pass-through to food prices."
   links:
     journal: "https://www.revues.armand-colin.com/eco-sc-politique/revue-deconomie-regionale-urbaine/revue-deconomie-regionale-urbaine-52026/enseignements-linflation-departements-francais-doutre-mer"
     pdf: ""
     ssrn: ""
-    doi: ""
+    doi: "https://doi.org/10.3917/reru.265.0777"
     plain_language: ""
+  # Temporary free access: the link hides itself after "until" (YYYY-MM-DD).
+  free_access:
+    url: "https://shs.cairn.info/tap-drxhlhzeviknx"
+    label: "Free full-text access until January 27"
+    until: "2027-01-27"
   abstract: |
     This paper examines how disaggregated consumer price index categories in the French overseas departments (DROMs) of Martinique, Guadeloupe and Réunion respond to three types of exogenous shock: natural disasters, global supply chain disruptions and local fiscal frictions. It uses monthly data from 1999 to 2021. Due to their structural characteristics, high import dependence, concentrated market structures, limited substitution possibilities and recurrent exposure to extreme weather events, these territories constitute a particularly relevant empirical setting, suggesting that standard inflation transmission mechanisms may operate differently from those observed in larger, more diversified economies. Furthermore, the absence of exchange rate fluctuations within the French monetary union enables shock transmission channels to be identified in isolation from currency effects.
 
