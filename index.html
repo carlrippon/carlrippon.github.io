@@ -324,6 +324,7 @@
           {% if show_links %}
           <div class="links">
             {% if has_abs %}<button class="abs-toggle" type="button" aria-expanded="false" aria-controls="abs-{{ paper.id }}">Abstract<span class="chev" aria-hidden="true">&#8964;</span></button>{% endif %}
+            {% if paper.free_access.url %}<a href="{{ paper.free_access.url }}" target="_blank" rel="noopener" data-until="{{ paper.free_access.until }}">{{ paper.free_access.label }}</a>{% endif %}
             {% if l.journal and l.journal != "" %}<a href="{{ l.journal }}" target="_blank" rel="noopener">Journal</a>{% endif %}
             {% if l.pdf and l.pdf != "" %}<a href="{{ l.pdf }}">Paper (PDF)</a>{% endif %}
             {% if l.ssrn and l.ssrn != "" %}<a href="{{ l.ssrn }}" target="_blank" rel="noopener">SSRN</a>{% endif %}
@@ -417,6 +418,12 @@
     var len = Math.ceil(curve.getTotalLength());
     curve.style.setProperty('--len', len);
   }
+
+  // temporary links: hide them once the day in data-until is over
+  document.querySelectorAll('[data-until]').forEach(function(a){
+    var d = a.getAttribute('data-until').split('-');
+    if(new Date() >= new Date(+d[0], +d[1]-1, +d[2]+1)){ a.hidden = true; }
+  });
 
   // abstract toggles
   document.querySelectorAll('.abs-toggle').forEach(function(btn){
